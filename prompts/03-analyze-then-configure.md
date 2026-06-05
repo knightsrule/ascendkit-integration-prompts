@@ -24,4 +24,4 @@ Then, using the document link shared by ascendkit.dev, configure all necessary r
 - Review the assistant's inferred summary before it provisions anything — code
   analysis is a best guess, not a spec.
 - Make sure the AscendKit CLI is installed and you are authenticated first.
-- The "document link shared by ascendkit.dev" arrives in your approval email.
+- The "document link shared by ascendkit.dev" is available after you sign up (open public beta).

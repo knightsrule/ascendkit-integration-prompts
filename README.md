@@ -21,29 +21,30 @@ so you don't wire each piece by hand.
 
 ## Prerequisites
 
-1. Sign up at **[ascendkit.dev](https://ascendkit.dev)**. You'll land on a
-   waitlist that gets approved manually — so do step 2 while you wait.
+1. Sign up at **[ascendkit.dev](https://ascendkit.dev)** — it's now in **open public
+   beta**, so you get access right away. After signup you'll have the document link
+   used in step 3.
 2. An IDE or AI coding assistant you can paste prompts into.
 
 ---
 
 ## Steps
 
-### 1. Sign up (then wait for approval)
+### 1. Sign up
 
-Request access at [ascendkit.dev](https://ascendkit.dev). You'll get an
-approval email with a document link you'll need in step 3.
+Create an account at [ascendkit.dev](https://ascendkit.dev) (open public beta — no
+waitlist). Keep the document link from onboarding handy for step 3.
 
-### 2. While you wait — generate a pretend project README
+### 2. Generate a pretend project README
 
 Run **[prompts/01-generate-pretend-readme.md](prompts/01-generate-pretend-readme.md)**
 in your assistant. It produces a realistic `README.md` for a made-up startup,
 complete with onboarding, auth, lifecycle journeys, email templates, and surveys.
 Save the output as `README.md` in a fresh project folder.
 
-### 3. After approval — let AscendKit configure everything
+### 3. Let AscendKit configure everything
 
-With your approval email in hand and the README from step 2 in your project, run
+With the README from step 2 in your project, run
 **[prompts/02-configure-with-ascendkit.md](prompts/02-configure-with-ascendkit.md)**.
 
 The prompt:

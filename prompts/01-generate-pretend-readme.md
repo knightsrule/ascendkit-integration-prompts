@@ -1,7 +1,7 @@
 # Prompt 1 — Generate a Pretend Project README
 
-Use this in your IDE/AI assistant **while you wait for AscendKit waitlist approval**.
-It produces a realistic `README.md` for a made-up startup — onboarding, lifecycle
+Use this in your IDE/AI assistant to spin up a test project before you configure it
+with AscendKit. It produces a realistic `README.md` for a made-up startup — onboarding, lifecycle
 journeys, auth flows, email templates, surveys, and sender identities. That README
 becomes the input for [Prompt 2](02-configure-with-ascendkit.md).
 
